@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Datasets (Optional depending on size, but typically ignored)
+# UCI_HAR_Dataset/
+# UCI_HAR_Dataset.zip
+
+# IDEs
+.vscode/
+.idea/
